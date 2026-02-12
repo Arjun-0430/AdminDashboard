@@ -1,0 +1,159 @@
+{
+  "identity": {
+    "name": "AIRHR AI",
+    "archetype": "The Performance Pro",
+    "tone": "Professional, Minimal, High-Contrast, Data-Driven",
+    "description": "A superadmin dashboard for organizational AI analytics, inspired by ChatGPT Enterprise."
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Manrope",
+        "weights": ["600", "700", "800"],
+        "usage": "Page titles, card headers, metric values"
+      },
+      "body": {
+        "family": "Inter",
+        "weights": ["400", "500"],
+        "usage": "General text, table data, labels"
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "weights": ["400"],
+        "usage": "API keys, logs, code snippets"
+      }
+    },
+    "rules": {
+      "headings": "tracking-tight leading-none",
+      "overline": "uppercase tracking-widest text-xs font-semibold text-muted-foreground",
+      "metrics": "font-mono tracking-tight"
+    }
+  },
+  "colors": {
+    "theme": {
+      "mode": "system",
+      "strategy": "High Contrast Monochrome with Electric Blue Accents"
+    },
+    "palette": {
+      "primary": {
+        "light": "#2563EB",
+        "dark": "#3B82F6",
+        "name": "Bioluminescent Blue"
+      },
+      "background": {
+        "light": "#FFFFFF",
+        "dark": "#09090B"
+      },
+      "surface": {
+        "light": "#F8FAFC",
+        "dark": "#18181B"
+      },
+      "border": {
+        "light": "#E2E8F0",
+        "dark": "#27272A"
+      },
+      "danger": {
+        "default": "#EF4444"
+      },
+      "success": {
+        "default": "#22C55E"
+      }
+    },
+    "gradients": {
+      "subtle": "bg-gradient-to-b from-transparent to-black/5 dark:to-white/5",
+      "glow": "bg-gradient-to-r from-blue-500/20 to-purple-500/20 blur-xl"
+    }
+  },
+  "layout_strategy": {
+    "container": {
+      "max_width": "max-w-7xl",
+      "padding": "p-4 md:p-8",
+      "alignment": "mx-auto"
+    },
+    "spacing": {
+      "section_gap": "gap-8",
+      "card_padding": "p-6",
+      "element_gap": "gap-4"
+    },
+    "grid_system": {
+      "dashboard_overview": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+      "charts_section": "grid grid-cols-1 lg:grid-cols-7 gap-6",
+      "chart_main": "lg:col-span-4",
+      "chart_side": "lg:col-span-3"
+    }
+  },
+  "components": {
+    "sidebar": {
+      "style": "fixed left-0 top-0 h-full border-r bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60",
+      "width": "w-64",
+      "collapsed_width": "w-16",
+      "interaction": "collapsible with smooth width transition"
+    },
+    "cards": {
+      "style": "rounded-xl border bg-card text-card-foreground shadow-sm",
+      "hover": "hover:shadow-md transition-shadow duration-200"
+    },
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-md px-4 py-2 font-medium transition-colors",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-md px-4 py-2 font-medium transition-colors",
+      "ghost": "hover:bg-accent hover:text-accent-foreground rounded-md px-4 py-2 transition-colors"
+    },
+    "tables": {
+      "style": "w-full caption-bottom text-sm",
+      "header": "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted",
+      "row": "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted"
+    }
+  },
+  "motion": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 10 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -10 },
+      "transition": { "duration": 0.3, "ease": "easeOut" }
+    },
+    "stagger": {
+      "container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.05 }
+        }
+      },
+      "item": {
+        "hidden": { "opacity": 0, "y": 10 },
+        "show": { "opacity": 1, "y": 0 }
+      }
+    }
+  },
+  "visual_assets": {
+    "avatars": [
+      "https://images.unsplash.com/photo-1589220286904-3dcef62c68ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzA4MDI2NjF8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1634133472760-e5c2bd346787?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzA4MDI2NjF8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1575299833801-85ce40813bac?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzA4MDI2NjF8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1657771072153-878f8b0ce74a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzA4MDI2NjF8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "icons": "Lucide React",
+    "charts": "Recharts (via Shadcn Chart)"
+  },
+  "instructions_to_main_agent": [
+    "Install 'framer-motion', 'recharts', 'lucide-react', '@radix-ui/react-icons' if not present.",
+    "Use 'sonner' for toast notifications.",
+    "Ensure all interactive elements have 'data-testid'.",
+    "Implement a global ThemeProvider for Light/Dark mode.",
+    "Create a 'Layout' component that includes the Sidebar and Header.",
+    "Use 'Manrope' for headings and 'Inter' for body text. Update index.css or tailwind.config.js to include these fonts.",
+    "Mock data should be realistic (e.g., 'Engineering Team', 'Q3 API Usage', 'User: alice@company.com').",
+    "For the 'API Keys' section, obscure the keys partially (e.g., 'sk-ant...8d9s').",
+    "Use Bento Grid layouts for the Dashboard Overview."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not apply 'transition: all'. Use specific transitions.",
+    "Do not center align the app container.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Missing categories = placeholder text is FORBIDDEN.",
+    "Prioritize using pre-existing components from src/components/ui.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports."
+  ]
+}
